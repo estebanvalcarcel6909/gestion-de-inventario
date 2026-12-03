@@ -1,0 +1,46 @@
+*.log
+.DS_Store
+Thumbs.db
+
+# Variables y credenciales
+.env
+.env.*
+!.env.example
+!.env.testing
+
+# Dependencias
+/vendor
+/node_modules
+
+# Archivos compilados
+/public/build
+/public/hot
+/public/storage
+
+# Base de datos local
+*.sqlite
+*.sqlite3
+*.db
+/database/*.sqlite
+/database/*.sqlite3
+/database/*.db
+
+# Laravel y caché
+/storage/*.key
+/storage/pail
+/bootstrap/cache/*.php
+.phpunit.result.cache
+/.phpunit.cache
+
+# Editores
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+.phpactor.json
+
+# Otros
+/auth.json
+Homestead.json
+Homestead.yaml
